@@ -1,0 +1,5 @@
+CD C:\Users\hemap\Priya_learning\mini_Projects\shopstream2
+docker compose up -d
+docker exec -it shopstream2-mysql-1  mysql -uroot -proot
+
+docker exec shopstream2-kafka-1 /opt/kafka/bin/kafka-console-consumer.sh --bootstrap-server localhost:9092 --topic shop.shop.orders --from-beginning --property print.key=true
